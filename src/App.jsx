@@ -4,9 +4,10 @@ import Done from './components/pages/done/Done'
 import Home from './components/pages/home/Home'
 
 function App() {
-	const routes = [{ id: 1, path: '/done', element: <Done /> },
-    { id: 2, path: '/', element: <Home /> },
-  ]
+	const routes = [
+		{ id: 1, path: '/done', element: <Done /> },
+		{ id: 2, path: '/', element: <Home /> },
+	]
 	return (
 		<>
 			<Routes>
